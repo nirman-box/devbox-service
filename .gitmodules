@@ -1,0 +1,3 @@
+[submodule ".cursor/rules/python-services"]
+	path = .cursor/rules/python-services
+	url = https://github.com/drivestream-lab/python-services-rules
